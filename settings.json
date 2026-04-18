@@ -1,0 +1,8 @@
+{
+  "project": "Agent Teams",
+  "version": "1.0.0",
+  "runtime_dir": "agent-runtime",
+  "agents_dir": "agents",
+  "claude_dir": "claude",
+  "thoughts_dir": "thoughts"
+}

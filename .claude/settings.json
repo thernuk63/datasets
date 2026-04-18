@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "coordinator": ".claude/agents/coordinator.md",
+    "scraper": ".claude/agents/scraper.md",
+    "analyst": ".claude/agents/analyst.md",
+    "reporter": ".claude/agents/reporter.md"
+  },
+  "worktrees_dir": ".claude/worktrees",
+  "thoughts_dir": "thoughts",
+  "pipeline": ["scraper", "analyst", "reporter"]
+}
